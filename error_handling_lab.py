@@ -12,6 +12,7 @@ def read_file(filename: str, encoding: str = "utf-8") -> str | None:
     Returns:
         str | None: File contents if successful, otherwise None.
     """
+    
     try:
         file_path = Path(filename)
 
